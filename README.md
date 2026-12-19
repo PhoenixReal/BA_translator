@@ -81,3 +81,11 @@ BA_Translator/
 - **Switch API to `POST` JSON:** Send requests in the body rather than query parameters (`?cau=...`) to safely handle longer text.
 - **Structured JSON in Rust:** Use `serde` / `serde_json` instead of manual `println!` formatting to avoid breaking JSON on quotes (`"`).
 - **Enhance UI/UX:** Add quick-fill sample buttons, Dark Mode, or dynamic color indicators based on the Scope Creep score.
+## Contributing
+
+Contributions are welcome! Once you have the project running via the **Setup** section above:
+
+1. **Fork** this repo and create a feature branch: `git checkout -b feat/your-feature`.
+2. **Edit & test** the full pipeline (`HTML/JS → Flask → Rust → C`).
+   - Remember to re-run `cargo build` if you edit Rust/C, and update `requirements.txt` if you add Python packages.
+3. **Commit & push** your branch, then open a **Pull Request** describing your change.

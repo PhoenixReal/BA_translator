@@ -79,3 +79,11 @@ BA_Translator/
 - **Đổi API sang `POST` JSON:** Gửi dữ liệu qua request body thay vì query string `?cau=...` để xử lý văn bản dài an toàn hơn.
 - **Chuẩn hóa xuất JSON trong Rust:** Dùng crate `serde` / `serde_json` thay cho `println!` thủ công để tránh lỗi khi chuỗi chứa dấu ngoặc kép `"`.
 - **Tăng trải nghiệm UI/UX:** Thêm các nút câu mẫu bấm nhanh, chế độ Dark Mode, hoặc đổi màu thẻ Scope Creep tự động theo mức điểm.
+## Đóng góp
+
+Mọi đóng góp đều được chào đón! Sau khi bạn đã chạy được dự án theo phần **Cài đặt & Chạy thử** ở trên:
+
+1. **Fork** repo này và tạo nhánh mới: `git checkout -b feat/ten-tinh-nang`.
+2. **Chỉnh sửa & kiểm thử** toàn luồng (`HTML/JS → Flask → Rust → C`).
+   - Nhớ chạy lại `cargo build` nếu sửa code Rust/C, và cập nhật `requirements.txt` nếu thêm thư viện Python.
+3. **Commit, push** nhánh của bạn rồi tạo **Pull Request** mô tả ngắn gọn thay đổi.
