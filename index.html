@@ -1,16 +1,57 @@
 <!DOCTYPE html>
-<html>
-    <body>
-        <textarea id="yeu-cau"></textarea>
-        <button id="dich-ra">Dịch!</button>
-        <div>
-            <h3>Ý nghĩa thực sự</h3>
-            <p id="y-nghia"></p>
-            <h3>Mức độ Scope Creep</h3>
-            <p id="muc-do"></p>
-            <h3>Câu trả lời khéo</h3>
-            <p id="tra-loi"></p>
-        </div>
-        <script src="app.js"></script>
-    </body>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BA Translator — Phiên dịch yêu cầu khách hàng</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <div class="stack-badge">HTML/JS • Flask • Rust • C</div>
+      <h1>BA Translator</h1>
+      <p class="subtitle">
+        Biến những câu yêu cầu “mơ hồ” từ khách hàng thành ngôn ngữ kỹ thuật rõ ràng và cảnh báo Scope Creep.
+      </p>
+    </header>
+
+    <section class="card input-card">
+      <label for="yeu-cau" class="field-label">Yêu cầu từ khách hàng</label>
+      <textarea
+        id="yeu-cau"
+        rows="4"
+        placeholder="Ví dụ: Em làm cho trang web này trông xịn hơn nữa giúp anh nhé..."
+      ></textarea>
+
+      <div class="actions">
+        <span class="hint">Mẹo: Thử câu ngắn, câu dài hoặc có cụm “xịn hơn nữa”</span>
+        <button id="dich-ra" type="button">Phân tích &amp; Dịch</button>
+      </div>
+    </section>
+
+    <section class="results-grid" aria-live="polite">
+      <article class="card result-card">
+        <span class="card-tag tag-blue">Ý nghĩa kỹ thuật</span>
+        <p id="y-nghia" class="result-text muted">Chờ bạn nhập yêu cầu…</p>
+      </article>
+
+      <article class="card result-card score-card">
+        <span class="card-tag tag-amber">Mức độ Scope Creep</span>
+        <p id="muc-do" class="score-value">—</p>
+      </article>
+
+      <article class="card result-card">
+        <span class="card-tag tag-green">Gợi ý trả lời</span>
+        <p id="tra-loi" class="result-text muted">Chưa có gợi ý nào.</p>
+      </article>
+    </section>
+
+    <footer class="footer">
+      Built with a 4-language pipeline: JavaScript → Python Flask → Rust → C
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
 </html>
