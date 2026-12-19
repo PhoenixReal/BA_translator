@@ -62,7 +62,7 @@ BA_Translator/
    # Linux/macOS:
    # source .venv/bin/activate
 
-   pip install flask flask-cors
+   pip install -r requirements.txt
    flask --app server run
    ```
 
