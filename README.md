@@ -45,7 +45,7 @@ BA_Translator/
 
 1. **Clone the repository**
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/PhoenixReal/BA_translator.git
    cd BA_Translator
    ```
 

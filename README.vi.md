@@ -43,7 +43,7 @@ BA_Translator/
 
 1. **Clone repo**
    ```bash
-   git clone <link-repo-cua-ban>
+   git clone https://github.com/PhoenixReal/BA_translator.git
    cd BA_Translator
    ```
 
